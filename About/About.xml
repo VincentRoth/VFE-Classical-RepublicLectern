@@ -30,5 +30,6 @@ Requires Harmony and Vanilla Factions Expanded - Classical. Supports RimWorld 1.
     <li>brrainz.harmony</li>
     <li>OskarPotocki.VFE.Classical</li>
     <li>OskarPotocki.VFE.Tribals</li>
+    <li>ferny.BetterArchitect</li>
   </loadAfter>
 </ModMetaData>

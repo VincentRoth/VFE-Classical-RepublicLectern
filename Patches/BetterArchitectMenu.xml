@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!-- Better Architect Menu: file the lectern under Education instead of Misc. -->
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Better Architect Menu</li>
+		</mods>
+		<match Class="PatchOperationReplace">
+			<success>Always</success>
+			<xpath>Defs/ThingDef[defName="VFECRL_RepublicLectern"]/designationCategory</xpath>
+			<value><designationCategory>Ferny_Outreach</designationCategory></value>
+		</match>
+	</Operation>
+</Patch>
